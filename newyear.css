@@ -1,0 +1,40 @@
+/* ============ New Year 2027 edition (enabled by newyear.js, auto-off after Jan 15) ============ */
+html.ny{
+  --cyan:#9be7ff;
+  --grad:linear-gradient(110deg,#bfe9ff 0%,#7dd3fc 30%,#f43f5e 62%,#fbbf24 85%,#bfe9ff 100%);
+}
+
+/* snowfall canvas */
+#nySnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+
+/* garland under the nav */
+.ny-garland{position:absolute;left:0;right:0;bottom:-14px;height:22px;pointer-events:none;overflow:hidden}
+.ny-garland svg{position:absolute;inset:0;width:100%;height:100%}
+.ny-garland i{position:absolute;top:6px;width:9px;height:13px;border-radius:50% 50% 45% 45%;
+  box-shadow:0 0 10px 2px currentColor;animation:nyBlink 2.4s infinite ease-in-out}
+.ny-garland i:nth-child(4n+1){color:#f43f5e;background:#f43f5e}
+.ny-garland i:nth-child(4n+2){color:#fbbf24;background:#fbbf24;animation-delay:.6s}
+.ny-garland i:nth-child(4n+3){color:#7dd3fc;background:#7dd3fc;animation-delay:1.2s}
+.ny-garland i:nth-child(4n+4){color:#34d399;background:#34d399;animation-delay:1.8s}
+@keyframes nyBlink{0%,100%{opacity:1;filter:brightness(1.25)}50%{opacity:.35;filter:brightness(.7)}}
+
+/* festive ribbon in the hero */
+.ny-ribbon{display:inline-flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 16px 8px 12px;border-radius:999px;
+  background:linear-gradient(90deg,rgba(244,63,94,.18),rgba(251,191,36,.14));border:1px solid rgba(251,191,36,.35);
+  color:#ffe8b0;font-weight:600;font-size:14px;letter-spacing:.2px}
+.ny-ribbon b{color:#fff}
+.ny-ribbon .ny-tree{font-size:18px;filter:drop-shadow(0 0 6px rgba(52,211,153,.6))}
+
+/* frosty hero screenshot + snow cap on the main window */
+html.ny .win.front{box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(190,233,255,.25),0 0 60px rgba(125,211,252,.18)}
+html.ny .win.front::before{content:"";position:absolute;left:-6px;right:-6px;top:-10px;height:22px;z-index:3;
+  background:radial-gradient(14px 10px at 8% 70%,#fff 60%,transparent 62%),radial-gradient(22px 12px at 26% 60%,#fff 60%,transparent 62%),
+  radial-gradient(18px 11px at 47% 72%,#fff 60%,transparent 62%),radial-gradient(26px 13px at 70% 58%,#fff 60%,transparent 62%),
+  radial-gradient(16px 10px at 91% 70%,#fff 60%,transparent 62%),linear-gradient(#fff,#eaf6ff) 0 70%/100% 40% no-repeat;
+  border-radius:10px 10px 4px 4px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+
+/* download button gets a warm festive glow */
+html.ny .btn:not(.btn-ghost){box-shadow:0 10px 30px rgba(244,63,94,.28),0 0 0 1px rgba(251,191,36,.25) inset}
+
+@media (prefers-reduced-motion:reduce){#nySnow{display:none}.ny-garland i{animation:none}}
+@media (max-width:720px){.ny-garland{display:none}.ny-ribbon{font-size:13px}}
