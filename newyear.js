@@ -70,6 +70,22 @@
     })(last);
   }
 
-  function go() { ribbon(); garland(); snow(); }
+  function hats() {
+    var imgs = document.querySelectorAll('img[src$="icon.png"]');
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im.parentNode.classList && im.parentNode.classList.contains('ny-hat')) continue;
+      var s = document.createElement('span'); s.className = 'ny-hat';
+      im.parentNode.insertBefore(s, im); s.appendChild(im);
+    }
+    // all three hero screenshots show the app header with the logo in the same place
+    var win = document.getElementById('heroWin');
+    if (win) {
+      var h = document.createElement('span'); h.className = 'ny-shot-hat';
+      win.appendChild(h); win.classList.add('ny-first');
+    }
+  }
+
+  function go() { hats(); ribbon(); garland(); snow(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
