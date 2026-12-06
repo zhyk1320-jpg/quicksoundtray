@@ -1,9 +1,9 @@
 /* New Year 2027 edition: snowfall, garland, festive ribbon.
-   Active from Dec 15 to Jan 15 only; add ?ny=1 to the URL to preview at any time, ?ny=0 to switch off. */
+   Active from Dec 1 (release of 1.4.0) to Jan 15 only; add ?ny=1 to the URL to preview at any time, ?ny=0 to switch off. */
 (function () {
   var q = location.search;
   var d = new Date(), m = d.getMonth(), day = d.getDate();
-  var season = (m === 11 && day >= 15) || (m === 0 && day <= 15);
+  var season = (m === 11 && day >= 1) || (m === 0 && day <= 15);
   if (/[?&]ny=0/.test(q) || !(season || /[?&]ny=1/.test(q))) return;
 
   document.documentElement.classList.add('ny');
