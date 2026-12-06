@@ -22,19 +22,19 @@ const I18N = {
     "cta.short":"Завантажити","cta.main":"Завантажити для Windows","cta.sub":"Setup · 46 МБ · Windows 10 / 11 x64",
     "cta.alt":"Інсталятор для всіх користувачів (потрібні права адміністратора)",
     "chip.mic":"Мікрофон вимкнено","chip.mode":"Режим «Геймінг» увімкнено",
-    "hero.badge":"Версія 1.3.0 · Безкоштовно","hero.t1":"Кожен звук\u00a0—","hero.t2":"в один клік.",
+    "hero.badge":"Версія 1.4.0 · Безкоштовно","hero.t1":"Кожен звук\u00a0—","hero.t2":"в один клік.",
     "hero.lead":"Компактний мікшер у треї, що замінює стандартний регулятор гучності Windows. Пристрої, застосунки, мікрофон і звукові режими — все під рукою.",
-    "hero.k1":"Без реклами та реєстрації","hero.k2":"Дані не збираються","hero.k3":"7 мов · 6 тем",
-    "st.1":"клік до будь-якого пристрою","st.2":"мов інтерфейсу","st.3":"тем оформлення","st.4":"вартість — повністю безкоштовно",
+    "hero.k1":"Без реклами та реєстрації","hero.k2":"Дані не збираються","hero.k3":"7 мов · 7 тем",
+    "st.1":"разів застосунок уже завантажили","st.2":"мов інтерфейсу","st.3":"тем оформлення","st.4":"вартість — повністю безкоштовно",
     "f.kicker":"Можливості","f.title":"Все, чого бракує мікшеру Windows","f.sub":"Одне охайне вікно замість п'яти різних меню в «Параметрах».",
     "f.1t":"Гучність застосунків","f.1d":"Окремий повзунок і mute для кожної програми: гра тихіше, Discord гучніше.",
-    "f.2t":"Пристрої в 1 клік","f.2d":"Колонки, навушники, гарнітура — перемикання виводу та запису одним натиском.",
+    "f.2t":"Пристрої в 1 клік","f.2d":"Колонки, навушники, гарнітура одним натиском. А ще свій вихід і мікрофон для кожного застосунку: гра в колонки, Discord у навушники.",
     "f.3t":"Мікрофон гарячою клавішею","f.3d":"Глобальна клавіша вимикає мікрофон з будь-якої гри чи застосунку.",
-    "f.4t":"Звукові режими","f.4d":"Стрим, ігри, музика, дзвінки — цілий набір налаштувань однією кнопкою, з відкатом якщо пристрій відключили.",
+    "f.4t":"Звукові режими","f.4d":"Стрим, ігри, музика, дзвінки — цілий набір налаштувань однією кнопкою або клавішами ALT+SHIFT+1…9, з відкатом якщо пристрій відключили.",
     "f.5t":"Автоприглушення","f.5d":"Вибрані застосунки стають тихішими, поки ви говорите в мікрофон.",
-    "f.6t":"Лагодження звуку","f.6d":"Виправляє типові проблеми зі звуком Windows за пару натискань.",
-    "f.7t":"Віджет і живий значок","f.7d":"Анімований значок у треї та віджет на робочому столі реагують на звук.",
-    "f.8t":"Приватно й локально","f.8d":"Нічого не надсилається в мережу. Налаштування зберігаються лише на вашому ПК, є експорт та імпорт.",
+    "f.6t":"Замість системного мікшера","f.6d":"Одна кнопка: автозапуск і значок QuickSoundTray на місці системного значка гучності. Плюс лагодження типових проблем зі звуком.",
+    "f.7t":"Годинник-віджет і живий значок","f.7d":"Годинник, дата й еквалайзер просто під ярликами робочого столу, а значок у треї танцює під звук.",
+    "f.8t":"Приватно й локально","f.8d":"Жодних даних про вас не надсилається. Налаштування зберігаються лише на вашому ПК, є експорт та імпорт.",
     "s.kicker":"Скріншоти","s.title":"Погляньте зсередини","s.t1":"Мікшер","s.t2":"Налаштування","s.t3":"Гарячі клавіші","s.t4":"Теми",
     "s.p1t":"Головне вікно","s.p1d":"Загальна гучність, швидкі режими, пристрій виводу й мікрофон — на одному екрані. Відкривається кліком по значку в треї або комбінацією ALT + SHIFT + S.",
     "s.p2t":"Налаштуйте під себе","s.p2d":"Тема, мова інтерфейсу, анімації та поведінка значка в треї. Все змінюється миттєво, без перезапуску.",
@@ -47,14 +47,14 @@ const I18N = {
     "q.1q":"Це справді безкоштовно?","q.1a":"Так. Жодної реклами, підписок і реєстрації.",
     "q.2q":"Чому Windows попереджає під час запуску?","q.2a":"SmartScreen показує попередження для нових програм, які ще мають мало завантажень. Натисніть «Докладніше» → «Усе одно запустити». Контрольну суму файлу можна звірити в розділі «Про застосунок».",
     "q.3q":"Які системи підтримуються?","q.3a":"Windows 10 і Windows 11, 64-біт. Додатково нічого встановлювати не потрібно.",
-    "q.4q":"Чи збирає застосунок дані?","q.4a":"Ні. Застосунок не надсилає дані в мережу. Усі налаштування зберігаються локально в %LOCALAPPDATA%\\QuickSoundTray.",
+    "q.4q":"Чи збирає застосунок дані?","q.4a":"Ні. Раз на день застосунок лише звіряє номер останньої версії з цим сайтом (перевірку можна вимкнути в налаштуваннях) — жодні дані про вас і ваш ПК не передаються. Усі налаштування зберігаються локально в %LOCALAPPDATA%\\QuickSoundTray.",
     "q.5q":"Чим відрізняються два інсталятори?","q.5a":"Основний встановлює програму лише для вашого користувача й не потребує прав адміністратора. Другий — для всіх користувачів комп'ютера.",
     "q.6q":"Знайшов баг або є ідея — куди писати?","q.6a":"У Telegram @Zhukkk_kkk або на пошту zhukskyline@gmail.com. Відповідаю особисто.",
     "c.title":"Спробуйте просто зараз","c.sub":"Безкоштовно. Без реєстрації. Видаляється в один клік.","c.copy":"Натисніть, щоб скопіювати",
     "ft.privacy":"Конфіденційність",
     "a.tag":"Компактний мікшер звуку для Windows","a.desc":"QuickSoundTray замінює стандартний мікшер гучності Windows компактним вікном у треї. Керуйте загальною гучністю, перемикайте пристрої відтворення й запису, регулюйте звук окремих застосунків і вимикайте мікрофон глобальною гарячою клавішею.",
     "a.ver":"Версія","a.os":"Система","a.size":"Розмір","a.sizev":"46 МБ","a.lic":"Ліцензія","a.licv":"Безкоштовно","a.langs":"Мови","a.hot":"Гарячі клавіші",
-    "pr.1":"QuickSoundTray не збирає, не зберігає на серверах і не передає жодних персональних даних. Застосунок не містить аналітики та реклами.",
+    "pr.1":"QuickSoundTray не збирає, не зберігає на серверах і не передає жодних персональних даних. Застосунок не містить аналітики та реклами. Єдиний мережевий запит — перевірка номера нової версії раз на день (вимикається в налаштуваннях).",
     "pr.2":"Усі налаштування зберігаються локально на вашому комп'ютері в теці %LOCALAPPDATA%\\QuickSoundTray і видаляються разом із застосунком.",
     "pr.3":"Цей сайт не використовує cookies і лічильники.",
     "t.title":"Завантаження почалося!","t.sub":"Відкрийте завантажений файл QuickSoundTray-Setup.exe і дотримуйтесь кроків інсталятора.","t.retry":"Завантаження не почалося?","t.link":"Завантажити вручну",
@@ -65,19 +65,19 @@ const I18N = {
     "cta.short":"Download","cta.main":"Download for Windows","cta.sub":"Setup · 46 MB · Windows 10 / 11 x64",
     "cta.alt":"Installer for all users (requires administrator rights)",
     "chip.mic":"Microphone muted","chip.mode":"“Gaming” mode on",
-    "hero.badge":"Version 1.3.0 · Free","hero.t1":"Every sound\u00a0—","hero.t2":"one click away.",
+    "hero.badge":"Version 1.4.0 · Free","hero.t1":"Every sound\u00a0—","hero.t2":"one click away.",
     "hero.lead":"A compact tray mixer that replaces the stock Windows volume control. Devices, apps, microphone and sound modes — all at your fingertips.",
-    "hero.k1":"No ads, no sign-up","hero.k2":"No data collected","hero.k3":"7 languages · 6 themes",
-    "st.1":"click to any device","st.2":"interface languages","st.3":"themes","st.4":"price — completely free",
+    "hero.k1":"No ads, no sign-up","hero.k2":"No data collected","hero.k3":"7 languages · 7 themes",
+    "st.1":"downloads so far","st.2":"interface languages","st.3":"themes","st.4":"price — completely free",
     "f.kicker":"Features","f.title":"Everything the Windows mixer is missing","f.sub":"One clean window instead of five different menus in Settings.",
     "f.1t":"Per-app volume","f.1d":"A separate slider and mute for every program: game quieter, Discord louder.",
-    "f.2t":"Devices in 1 click","f.2d":"Speakers, headphones, headset — switch output and input with a single click.",
+    "f.2t":"Devices in 1 click","f.2d":"Speakers, headphones, headset in one click. Plus a separate output and microphone for every app: game on speakers, Discord on headphones.",
     "f.3t":"Mic mute hotkey","f.3d":"A global hotkey mutes your microphone from any game or app.",
-    "f.4t":"Sound modes","f.4d":"Streaming, gaming, music, calls — a whole set of settings in one click, with fallback if a device disconnects.",
+    "f.4t":"Sound modes","f.4d":"Streaming, gaming, music, calls — a whole set of settings in one click or with ALT+SHIFT+1…9, with fallback if a device disconnects.",
     "f.5t":"Auto-ducking","f.5d":"Selected apps get quieter while you speak into the mic.",
-    "f.6t":"Sound fixes","f.6d":"Fixes common Windows audio problems in a couple of clicks.",
-    "f.7t":"Widget & live icon","f.7d":"An animated tray icon and desktop widget react to sound.",
-    "f.8t":"Private & local","f.8d":"Nothing is sent over the network. Settings stay on your PC, with export and import.",
+    "f.6t":"Replaces the system mixer","f.6d":"One button: autostart and the QuickSoundTray icon in place of the system volume icon. Plus one-click fixes for common sound problems.",
+    "f.7t":"Clock widget & live icon","f.7d":"A clock, date and equalizer right under your desktop icons, and a tray icon that dances to the sound.",
+    "f.8t":"Private & local","f.8d":"No data about you is ever sent. Settings stay on your PC, with export and import.",
     "s.kicker":"Screenshots","s.title":"Take a look inside","s.t1":"Mixer","s.t2":"Settings","s.t3":"Hotkeys","s.t4":"Themes",
     "s.p1t":"Main window","s.p1d":"Master volume, quick modes, output device and microphone — on one screen. Opens with a click on the tray icon or ALT + SHIFT + S.",
     "s.p2t":"Make it yours","s.p2d":"Theme, interface language, animations and tray icon behaviour. Everything applies instantly, no restart.",
@@ -90,14 +90,14 @@ const I18N = {
     "q.1q":"Is it really free?","q.1a":"Yes. No ads, no subscriptions, no sign-up.",
     "q.2q":"Why does Windows show a warning?","q.2a":"SmartScreen warns about new apps that don't have many downloads yet. Click “More info” → “Run anyway”. You can verify the file checksum in the About section.",
     "q.3q":"Which systems are supported?","q.3a":"Windows 10 and Windows 11, 64-bit. Nothing else needs to be installed.",
-    "q.4q":"Does the app collect data?","q.4a":"No. The app sends nothing over the network. All settings are stored locally in %LOCALAPPDATA%\\QuickSoundTray.",
+    "q.4q":"Does the app collect data?","q.4a":"No. Once a day the app only compares the latest version number with this website (you can turn it off in Settings) — nothing about you or your PC is sent. All settings are stored locally in %LOCALAPPDATA%\\QuickSoundTray.",
     "q.5q":"What's the difference between the two installers?","q.5a":"The main one installs for your user only and needs no admin rights. The second installs for all users of the PC.",
     "q.6q":"Found a bug or have an idea?","q.6a":"Message me on Telegram @Zhukkk_kkk or email zhukskyline@gmail.com. I reply personally.",
     "c.title":"Try it right now","c.sub":"Free. No sign-up. Uninstalls in one click.","c.copy":"Click to copy",
     "ft.privacy":"Privacy",
     "a.tag":"Compact sound mixer for Windows","a.desc":"QuickSoundTray replaces the stock Windows volume mixer with a compact tray window. Control master volume, switch playback and recording devices, adjust individual apps and mute your mic with a global hotkey.",
     "a.ver":"Version","a.os":"System","a.size":"Size","a.sizev":"46 MB","a.lic":"License","a.licv":"Free","a.langs":"Languages","a.hot":"Hotkeys",
-    "pr.1":"QuickSoundTray does not collect, store on servers or transmit any personal data. The app contains no analytics or ads.",
+    "pr.1":"QuickSoundTray does not collect, store on servers or transmit any personal data. The app contains no analytics or ads. Its only network request is a once-a-day check of the latest version number (can be turned off in Settings).",
     "pr.2":"All settings are stored locally in %LOCALAPPDATA%\\QuickSoundTray and are removed together with the app.",
     "pr.3":"This website uses no cookies or trackers.",
     "t.title":"Download started!","t.sub":"Open the downloaded QuickSoundTray-Setup.exe and follow the installer steps.","t.retry":"Download didn't start?","t.link":"Download manually",
@@ -109,6 +109,20 @@ const I18N = {
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- download counter (total only, from downloads.json) ---------- */
+(() => {
+  const el = document.getElementById("dlTotal");
+  if (!el) return;
+  fetch("downloads.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (!d || !(d.total > 0)) return;
+      el.dataset.count = String(d.total);
+      if (el.textContent !== "0") el.textContent = String(d.total); // the stat already animated
+    })
+    .catch(() => {});
+})();
 
 /* ---------- i18n ---------- */
 const nodes = $$("[data-i18n]");
